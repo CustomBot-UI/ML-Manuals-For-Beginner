@@ -383,8 +383,7 @@ notebook>=6.5.0
 
 ## 👨‍💻 Author
 
-**[Your Name]**  
-[Your University / Course Name]  
+CustomBot-UI  
 Machine Learning Lab — 2026
 
 ---
