@@ -6,7 +6,7 @@
 ![Dataset](https://img.shields.io/badge/Dataset-LOL%2010min-purple)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 ![Type](https://img.shields.io/badge/Type-Lab%20Manual-yellow)
-
+Made with AI help
 ---
 
 ## 📌 Project Overview
